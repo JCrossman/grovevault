@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grove: notes you can talk to</title>
+  <meta name="description" content="Grove is a local-first notes app for Mac and iPhone. Plain Markdown files, linked thinking, a 3D graph, encrypted private notes, and an assistant you can talk to.">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://grovevault.ca/">
+  <meta property="og:title" content="Grove: notes you can talk to">
+  <meta property="og:description" content="Local-first linked notes for Mac and iPhone, with an assistant you can talk to.">
+  <meta property="og:image" content="https://grovevault.ca/img/assistant.jpg">
+  <meta property="og:url" content="https://grovevault.ca/">
+  <meta name="theme-color" content="#16181b">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="/"><img src="img/icon.svg" alt="" width="28" height="28"> Grove</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#private">Privacy</a>
+      <a class="btn small" href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>Your notes, linked.<br><span>And now you can talk to them.</span></h1>
+      <p class="lede">Grove is a notes app for Mac and iPhone. Your vault is a plain folder of Markdown files you own. Link ideas, see them as a graph, and ask your notes questions out loud.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/JCrossman/grovevault/releases/latest/download/Grove.dmg" data-dl="mac">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 3v11.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4L10 14.2V3h2zM4 19h16v2H4z"/></svg>
+          Download for Mac
+        </a>
+        <a class="btn ghost" href="#iphone">iPhone beta</a>
+      </div>
+      <p class="fine">Free · macOS on Apple silicon · signed and notarized by Apple · <span id="ver">latest version</span></p>
+      <figure class="shot hero-shot">
+        <img src="img/editor.jpg" width="2000" height="1229" alt="Grove's editor showing a note in reading view, a file tree on the left and backlinks on the right">
+      </figure>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="f-h">
+      <h2 id="f-h">Everything a thinking tool needs. Nothing that locks you in.</h2>
+      <ul class="grid">
+        <li>
+          <h3>Plain Markdown files</h3>
+          <p>Every note is a <code>.md</code> file in a folder you choose. Open an existing Obsidian vault and it just works: wikilinks, embeds, callouts, properties.</p>
+        </li>
+        <li>
+          <h3>Links and backlinks</h3>
+          <p>Type <code>[[</code> to link. Grove shows linked and unlinked mentions, and rewrites every link when you rename a note.</p>
+        </li>
+        <li>
+          <h3>Graph in 2D and 3D</h3>
+          <p>See how your ideas connect, orbit the graph in 3D, and scrub a timeline to watch your vault grow.</p>
+        </li>
+        <li>
+          <h3>An assistant that edits</h3>
+          <p>Ask about your notes and get answers that cite them. Ask it to add to a list or start a new note, with one-click undo.</p>
+        </li>
+        <li>
+          <h3>Voice conversations</h3>
+          <p>Talk to your vault and hear it answer. Interrupt any time. Save the conversation as a note when you're done.</p>
+        </li>
+        <li>
+          <h3>Build from a note</h3>
+          <p>Write what you want made, press Build, and a coding agent turns the note into a working project on your Mac.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="split" aria-labelledby="a-h">
+      <div>
+        <h2 id="a-h">Ask, and it writes it down.</h2>
+        <p>The assistant reads the notes you allow and shows exactly what it changed. Every edit has an Undo button, and you can set it to ask first.</p>
+        <p>Bring your own key for Claude, OpenAI or OpenRouter. Your notes go only to the provider you pick.</p>
+      </div>
+      <figure class="shot"><img src="img/assistant.jpg" width="1600" height="983" loading="lazy" alt="The assistant panel adding sunscreen and bug spray to a packing list, with Open and Undo buttons next to each change"></figure>
+    </section>
+
+    <section class="split rev" aria-labelledby="v-h">
+      <div>
+        <h2 id="v-h">Talk it through.</h2>
+        <p>Open a voice conversation and ask what you wrote about anything. Grove finds the notes, answers out loud in about a second, and links what it used.</p>
+        <p>Voice runs on ElevenLabs with your own key.</p>
+      </div>
+      <figure class="shot"><img src="img/voice.jpg" width="1600" height="1075" loading="lazy" alt="A voice conversation window in Grove answering a spoken question about the graph view"></figure>
+    </section>
+
+    <section id="private" class="private" aria-labelledby="p-h">
+      <h2 id="p-h">Private means private.</h2>
+      <ul class="grid three">
+        <li>
+          <h3>Local first</h3>
+          <p>No Grove account and no Grove server. Your vault lives on your disk, or in any sync folder you already use.</p>
+        </li>
+        <li>
+          <h3>Encrypted notes</h3>
+          <p>Lock a note or a folder and it's encrypted inside its file with <a href="https://age-encryption.org">age</a>. Unlock with Touch ID, Face ID or a passphrase.</p>
+        </li>
+        <li>
+          <h3>Kept from AI</h3>
+          <p>Locked notes never reach the assistant, builds, search or the graph. Keys stay in your Keychain.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="download" class="download" aria-labelledby="d-h">
+      <h2 id="d-h">Get Grove</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Mac</h3>
+          <p>macOS on Apple silicon (M1 or later). Open the download and drag Grove to Applications. It updates itself.</p>
+          <a class="btn" href="https://github.com/JCrossman/grovevault/releases/latest/download/Grove.dmg">Download for Mac</a>
+        </div>
+        <div class="card" id="iphone">
+          <h3>iPhone</h3>
+          <p>Grove for iPhone is in private beta on TestFlight, with the same vault, voice and private notes. A public beta link is coming soon.</p>
+        </div>
+        <div class="card muted">
+          <h3>Windows and Android</h3>
+          <p>In the works. Your vault is plain Markdown, so it will open there as is.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><img src="img/icon.svg" alt="" width="20" height="20"> Grove · <a href="https://github.com/JCrossman/grovevault/releases">All releases</a></p>
+  </footer>
+  <script>
+    // Show the current version from the public releases feed; the link works without it.
+    fetch('https://api.github.com/repos/JCrossman/grovevault/releases/latest')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (j && j.tag_name) document.getElementById('ver').textContent = 'version ' + j.tag_name.replace(/^v/, ''); })
+      .catch(() => {});
+  </script>
+</body>
+</html>
