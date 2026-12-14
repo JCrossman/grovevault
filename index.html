@@ -20,6 +20,7 @@
     <a class="brand" href="/"><img src="img/icon.svg" alt="" width="28" height="28"> Grove</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
+      <a href="#kindle">Kindle</a>
       <a href="#private">Privacy</a>
       <a class="btn small" href="#download">Download</a>
     </nav>
@@ -81,6 +82,21 @@
       <figure class="shot"><img src="img/assistant.jpg" width="1600" height="983" loading="lazy" alt="The assistant panel adding sunscreen and bug spray to a packing list, with Open and Undo buttons next to each change"></figure>
     </section>
 
+    <section class="build" aria-labelledby="b-h">
+      <h2 id="b-h">Write a note. Press Build.</h2>
+      <p class="sub">Grove turns a short idea into a build brief: who it's for, what the first version does, and how you'll know it's done. A coding agent then builds it on your Mac, tests it, and logs the result back in the note.</p>
+      <div class="pair">
+        <figure class="shot">
+          <img src="img/build-note.jpg" width="2000" height="1286" loading="lazy" alt="A build brief note in Grove for a one-page bill splitter, marked Built, with its goals, checks and a Build again button">
+          <figcaption>The note: a brief Grove wrote from a one-line idea.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/build-app.jpg" width="2000" height="1250" loading="lazy" alt="The finished bill splitter app showing a 100 dollar bill with a 20 percent tip split four ways at 30 dollars each">
+          <figcaption>The build: a working bill splitter, made in 8 minutes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="split rev" aria-labelledby="v-h">
       <div>
         <h2 id="v-h">Talk it through.</h2>
@@ -88,6 +104,23 @@
         <p>Voice runs on ElevenLabs with your own key.</p>
       </div>
       <figure class="shot"><img src="img/voice.jpg" width="1600" height="1075" loading="lazy" alt="A voice conversation window in Grove answering a spoken question about the graph view"></figure>
+    </section>
+
+    <section id="kindle" class="kindle" aria-labelledby="k-h">
+      <div class="kindle-copy">
+        <h2 id="k-h">Your Kindle highlights, in your vault.</h2>
+        <p>The free Kindle connector brings the highlights and notes from your Kindle books into your vault, one note per book, linked to the notes you already have.</p>
+        <ul class="ticks">
+          <li>Type a short note on a highlight, like <code>@research is this still true?</code> or <code>@todo</code>, and Claude carries it out and links the result back.</li>
+          <li>Syncs in the background, appends only, and never rewrites what you wrote.</li>
+          <li>Runs on your Mac. Your library never leaves it.</li>
+        </ul>
+        <div class="cta left">
+          <a class="btn" id="kindle-dl" href="https://github.com/JCrossman/kindle-mcp/releases/latest">Download the Kindle connector</a>
+          <a class="btn ghost" href="https://github.com/JCrossman/kindle-mcp#readme">How it works</a>
+        </div>
+        <p class="fine">In Grove: Settings → Connectors → Browse → Kindle. In Claude Desktop: open the downloaded <code>.mcpb</code> file and click Install. Free and open source.</p>
+      </div>
     </section>
 
     <section id="private" class="private" aria-labelledby="p-h">
@@ -136,6 +169,14 @@
     fetch('https://api.github.com/repos/JCrossman/grovevault/releases/latest')
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => { if (j && j.tag_name) document.getElementById('ver').textContent = 'version ' + j.tag_name.replace(/^v/, ''); })
+      .catch(() => {});
+    // Point the Kindle button straight at the newest .mcpb; without this it opens the release page.
+    fetch('https://api.github.com/repos/JCrossman/kindle-mcp/releases/latest')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => {
+        const a = j && (j.assets || []).find((x) => x.name.endsWith('.mcpb'));
+        if (a) document.getElementById('kindle-dl').href = a.browser_download_url;
+      })
       .catch(() => {});
   </script>
 </body>
