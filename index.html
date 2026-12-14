@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grove: notes you can talk to</title>
-  <meta name="description" content="Grove is a local-first notes app for Mac and iPhone. Plain Markdown files, linked thinking, a 3D graph, encrypted private notes, and an assistant you can talk to.">
+  <meta name="description" content="Grove is a local-first notes app for Mac and iPhone. Plain Markdown files, linked thinking, a 3D graph, encrypted private notes, and an assistant you can talk to, with any AI you choose, even models you run yourself.">
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://grovevault.ca/">
   <meta property="og:title" content="Grove: notes you can talk to">
@@ -20,6 +20,8 @@
     <a class="brand" href="/"><img src="img/icon.svg" alt="" width="28" height="28"> Grove</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
+      <a href="#ai">Your AI</a>
+      <a href="#voice">Voice</a>
       <a href="#kindle">Kindle</a>
       <a href="#private">Privacy</a>
       <a class="btn small" href="#download">Download</a>
@@ -59,12 +61,12 @@
           <p>See how your ideas connect, orbit the graph in 3D, and scrub a timeline to watch your vault grow.</p>
         </li>
         <li>
-          <h3>An assistant that edits</h3>
-          <p>Ask about your notes and get answers that cite them. Ask it to add to a list or start a new note, with one-click undo.</p>
+          <h3>Any AI, even your own</h3>
+          <p>Claude, OpenAI, OpenRouter, Groq, or models you run yourself with Ollama, LM Studio, oMLX or your own server. Ask about your notes and get answers that cite them.</p>
         </li>
         <li>
-          <h3>Voice conversations</h3>
-          <p>Talk to your vault and hear it answer. Interrupt any time. Save the conversation as a note when you're done.</p>
+          <h3>Voice by ElevenLabs</h3>
+          <p>Talk to your vault and hear it answer in a natural voice. Interrupt any time. Save the conversation as a note when you're done.</p>
         </li>
         <li>
           <h3>Build from a note</h3>
@@ -77,9 +79,31 @@
       <div>
         <h2 id="a-h">Ask, and it writes it down.</h2>
         <p>The assistant reads the notes you allow and shows exactly what it changed. Every edit has an Undo button, and you can set it to ask first.</p>
-        <p>Bring your own key for Claude, OpenAI or OpenRouter. Your notes go only to the provider you pick.</p>
+        <p>Your notes go only to the AI you pick, and with a local model they never leave hardware you own.</p>
       </div>
       <figure class="shot"><img src="img/assistant.jpg" width="1600" height="983" loading="lazy" alt="The assistant panel adding sunscreen and bug spray to a packing list, with Open and Undo buttons next to each change"></figure>
+    </section>
+
+    <section id="ai" class="byo" aria-labelledby="ai-h">
+      <h2 id="ai-h">Bring your own AI.</h2>
+      <p class="sub">Grove has no AI of its own and no subscription. Connect the models you already use, or run your own. The assistant, voice and background jobs all use the model you pick, and you can switch any time.</p>
+      <ul class="grid three">
+        <li>
+          <h3>Cloud models, your key</h3>
+          <p>Claude, OpenAI, OpenRouter and Groq. Keys stay in your Keychain, and you pay the provider directly. Grove takes nothing.</p>
+        </li>
+        <li>
+          <h3>Local models, your hardware</h3>
+          <p>Run models with Ollama, LM Studio or oMLX on this Mac, or on any computer you own: a Mac mini, a PC, a Linux box with a GPU. Your notes never leave your own hardware.</p>
+        </li>
+        <li>
+          <h3>Any OpenAI-compatible server</h3>
+          <p>Point Grove at any endpoint that speaks the OpenAI API, at home or in your own cloud, like this one on your network:<br><code>http://mac-mini.local:8000/v1</code></p>
+        </li>
+      </ul>
+      <ul class="chips" aria-label="Providers that work with Grove">
+        <li>Claude</li><li>OpenAI</li><li>OpenRouter</li><li>Groq</li><li>Ollama</li><li>LM Studio</li><li>oMLX</li><li>Any OpenAI-compatible server</li>
+      </ul>
     </section>
 
     <section class="build" aria-labelledby="b-h">
@@ -97,11 +121,17 @@
       </div>
     </section>
 
-    <section class="split rev" aria-labelledby="v-h">
+    <section id="voice" class="split rev voice" aria-labelledby="v-h">
       <div>
+        <p class="eyebrow">Voice by ElevenLabs</p>
         <h2 id="v-h">Talk it through.</h2>
         <p>Open a voice conversation and ask what you wrote about anything. Grove finds the notes, answers out loud in about a second, and links what it used.</p>
-        <p>Voice runs on ElevenLabs with your own key.</p>
+        <ul class="ticks">
+          <li>Lifelike voices from ElevenLabs. Pick one from its library and set how expressive it sounds.</li>
+          <li>Eleven v4 Turbo starts speaking in about a second, and you can cut in any time.</li>
+          <li>Your AI does the thinking: any model above, local ones included. ElevenLabs only speaks and listens.</li>
+          <li>On Mac and iPhone, with your own ElevenLabs key. Save any conversation as a note.</li>
+        </ul>
       </div>
       <figure class="shot"><img src="img/voice.jpg" width="1600" height="1075" loading="lazy" alt="A voice conversation window in Grove answering a spoken question about the graph view"></figure>
     </section>
@@ -111,7 +141,7 @@
         <h2 id="k-h">Your Kindle highlights, in your vault.</h2>
         <p>The free Kindle connector brings the highlights and notes from your Kindle books into your vault, one note per book, linked to the notes you already have.</p>
         <ul class="ticks">
-          <li>Type a short note on a highlight, like <code>@research is this still true?</code> or <code>@todo</code>, and Claude carries it out and links the result back.</li>
+          <li>Type a short note on a highlight, like <code>@research is this still true?</code> or <code>@todo</code>, and your AI carries it out and links the result back.</li>
           <li>Syncs in the background, appends only, and never rewrites what you wrote.</li>
           <li>Runs on your Mac. Your library never leaves it.</li>
         </ul>
