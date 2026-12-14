@@ -145,3 +145,9 @@ footer p { display: flex; gap: 8px; align-items: center; justify-content: center
 .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 13px; font-weight: 650; color: var(--accent-text) !important; margin-bottom: 10px; }
 .split.rev.voice { grid-template-columns: 1.5fr 1fr; }
 @media (max-width: 860px) { .split.rev.voice { grid-template-columns: 1fr; } }
+.private h2 { margin-bottom: 14px; }
+.private .sub { color: var(--muted); text-align: center; max-width: 680px; margin: 0 auto 40px; }
+.profiles { margin: 28px auto 0; max-width: 860px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: var(--radius); padding: 28px 30px; background: color-mix(in srgb, var(--accent) 7%, var(--bg-alt)); }
+.profiles h3 { margin-top: 0; font-size: 1.3rem; }
+.profiles > p:not(.eyebrow) { color: var(--muted); }
+.profiles .ticks { margin-bottom: 0; }
