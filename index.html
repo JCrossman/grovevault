@@ -9,7 +9,16 @@
   <link rel="canonical" href="https://grovevault.ca/">
   <meta property="og:title" content="Grove: the AI-native private notes app">
   <meta property="og:description" content="The AI-native private notes app. Plain Markdown you own, any AI you choose, no account. Free.">
-  <meta property="og:image" content="https://grovevault.ca/img/assistant.jpg">
+  <meta property="og:image" content="https://grovevault.ca/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Grove: the AI-native notes app. Private by design. Shown with Grove's 3D graph of a notes vault.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Grove">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grove: the AI-native private notes app">
+  <meta name="twitter:description" content="The AI-native private notes app. Plain Markdown you own, any AI you choose, no account. Free.">
+  <meta name="twitter:image" content="https://grovevault.ca/img/og.png">
   <meta property="og:url" content="https://grovevault.ca/">
   <meta name="theme-color" content="#16181b">
   <link rel="stylesheet" href="styles.css">
@@ -20,10 +29,11 @@
     <a class="brand" href="/"><img src="img/icon.svg" alt="" width="28" height="28"> Grove</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
+      <a href="#graph">Graph</a>
       <a href="#private">Privacy</a>
       <a href="#ai">Your AI</a>
       <a href="#voice">Voice</a>
-      <a href="#kindle">Kindle</a>
+      <a href="#health">Health</a>
       <a class="btn small" href="#download">Download</a>
     </nav>
   </header>
@@ -41,7 +51,7 @@
       </div>
       <p class="fine">Free · No account · No subscription · Mac <span id="ver">latest version</span> for Apple silicon</p>
       <figure class="shot hero-shot">
-        <img src="img/editor.jpg" width="2000" height="1229" alt="Grove's editor showing a note in reading view, a file tree on the left and backlinks on the right">
+        <picture><source srcset="img/editor-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/editor-light.jpg" width="2000" height="1250" alt="Grove's editor showing a note in reading view, a file tree on the left and backlinks on the right"></picture>
       </figure>
     </section>
 
@@ -57,12 +67,24 @@
           <p>Type <code>[[</code> to link. Grove shows linked and unlinked mentions, and rewrites every link when you rename a note.</p>
         </li>
         <li>
-          <h3>Graph in 2D and 3D</h3>
-          <p>See how your ideas connect, orbit the graph in 3D, and scrub a timeline to watch your vault grow.</p>
+          <h3>Graph in 2D, 3D and time</h3>
+          <p>See how ideas connect, orbit them in 3D, and replay how your vault grew. <a href="#graph">See the time-lapse</a></p>
+        </li>
+        <li>
+          <h3>Boards</h3>
+          <p>An endless whiteboard for notes, images, PDFs and links, joined with labelled arrows. Saved in the open JSON Canvas format, and private notes stay locked on the board.</p>
+        </li>
+        <li>
+          <h3>Tables from your notes</h3>
+          <p>Turn note properties into a live table or card view. Filter, sort and edit a cell, and Grove writes it back to the note.</p>
+        </li>
+        <li>
+          <h3>Publish a garden</h3>
+          <p>Turn chosen notes into a website with links, backlinks, a graph and search. Nothing publishes unless you switch it on, and Grove exports a site folder you can host anywhere.</p>
         </li>
         <li>
           <h3>Your choice of AI, even your own</h3>
-          <p>Claude, OpenAI, OpenRouter, Groq, or models you run yourself with Ollama, LM Studio, oMLX (on Mac) or your own server. Ask about your notes and get answers that cite them.</p>
+          <p>Cloud or local, your pick, and switch any time. Ask about your notes and get answers that cite them. <a href="#ai">How it works</a></p>
         </li>
         <li>
           <h3>Talk to your notes</h3>
@@ -73,6 +95,20 @@
           <p>Write what you want made, press Build, and a coding agent turns the note into a working project on your computer.</p>
         </li>
       </ul>
+      <p class="a11y-line">Made for everyone: text size up to 250%, Dynamic Type on iPhone, reduce motion, increased contrast, full keyboard navigation, and a screen-reader view of the graph.</p>
+    </section>
+
+
+    <section id="graph" class="graph" aria-labelledby="g-h">
+      <p class="eyebrow">2D · 3D · 4D</p>
+      <h2 id="g-h">Watch your thinking grow.</h2>
+      <p class="sub">Your notes as a living map. Explore it flat, orbit it in 3D, then press play on the timeline and watch every note and link appear in the order your vault grew.</p>
+      <figure class="shot"><picture><source srcset="img/graph-timeline-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/graph-timeline-light.jpg" width="2000" height="1250" loading="lazy" alt="Grove's 3D graph of a notes vault partway through a time-lapse. The timeline slider is about three quarters along and the newest notes glow green as they appear."></picture></figure>
+      <ul class="ticks">
+        <li>Each note appears when it was written. Grove uses the date in the note, or when the file was made.</li>
+        <li>Links are timestamped from now on, and Grove estimates when your older links were made, marked as estimates.</li>
+        <li>Works on Mac and iPhone. Prefer text? Switch the graph to a list that screen readers can read.</li>
+      </ul>
     </section>
 
     <section class="split" aria-labelledby="a-h">
@@ -80,8 +116,9 @@
         <h2 id="a-h">An assistant that edits, with Undo.</h2>
         <p>The assistant reads the notes you allow and shows exactly what it changed. Every edit has an Undo button, and you can set it to ask first.</p>
         <p>Your notes go only to the AI you pick. Nothing passes through Grove.</p>
+        <p>Chats are saved in your vault and synced like notes. Switch on Don't save for any chat, or Forget it later. Deleted notes go to Trash, where you can restore them until it empties itself after 30 days (you can change that).</p>
       </div>
-      <figure class="shot"><img src="img/assistant.jpg" width="1600" height="983" loading="lazy" alt="The assistant panel adding sunscreen and bug spray to a packing list, with Open and Undo buttons next to each change"></figure>
+      <figure class="shot"><picture><source srcset="img/assistant-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/assistant-light.jpg" width="2000" height="1250" loading="lazy" alt="The assistant panel, running a local Llama model, adding sunscreen and bug spray to a packing list and creating a bookings note, with Open and Undo buttons next to each change"></picture></figure>
     </section>
 
     <section id="private" class="private" aria-labelledby="p-h">
@@ -102,7 +139,7 @@
         </li>
       </ul>
       <div class="profiles" id="profiles">
-        <p class="eyebrow">Coming soon</p>
+        <p class="eyebrow">New</p>
         <h3>Privacy profiles: one tap decides where your words go.</h3>
         <p>Switch between profiles like Everyday, Private and Health. Each one sets which model answers, which voice speaks, whether chats are saved, and whether web search and connectors are on. A banner always shows where your messages are going, local or cloud and which company.</p>
         <ul class="ticks">
@@ -140,7 +177,7 @@
       <p class="sub">Grove turns a short idea into a build brief: who it's for, what the first version does, and how you'll know it's done. A coding agent then builds it on your computer, tests it, and logs the result back in the note.</p>
       <div class="pair">
         <figure class="shot">
-          <img src="img/build-note.jpg" width="2000" height="1286" loading="lazy" alt="A build brief note in Grove for a one-page bill splitter, marked Built, with its goals, checks and a Build again button">
+          <picture><source srcset="img/build-note-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/build-note-light.jpg" width="2000" height="1250" loading="lazy" alt="A build brief note in Grove for a one-page bill splitter, marked Built, with its goals, checks and a Build again button"></picture>
           <figcaption>The note: a brief Grove wrote from a one-line idea.</figcaption>
         </figure>
         <figure class="shot">
@@ -161,8 +198,33 @@
           <li>Your AI does the thinking: any model above, local ones included. ElevenLabs only speaks and listens.</li>
           <li>Uses your own ElevenLabs key, which means your speech and the spoken answers go to ElevenLabs. Save any conversation as a note.</li>
         </ul>
+        <div class="cta left">
+          <a class="btn ghost" href="https://elevenlabs.io/app/settings/api-keys" rel="noopener">Get an ElevenLabs key</a>
+        </div>
+        <p class="fine">Give the key these permissions: Text to Speech, Speech to Text, Voices: Read and Models: Read. Then paste it in Grove under Settings → This device → Voice.</p>
+        <p class="fine">Coming soon: talk to your notes hands-free in CarPlay.</p>
       </div>
-      <figure class="shot"><img src="img/voice.jpg" width="1600" height="1075" loading="lazy" alt="A voice conversation window in Grove answering a spoken question about the graph view"></figure>
+      <figure class="shot"><picture><source srcset="img/voice-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/voice-light.jpg" width="2000" height="1250" loading="lazy" alt="A voice conversation window in Grove answering spoken questions about the graph view and tags, with the timing of each answer"></picture></figure>
+    </section>
+
+    <section id="health" class="health" aria-labelledby="h-h">
+      <div class="kindle-copy">
+        <p class="eyebrow">Optional · Mac</p>
+        <h2 id="h-h">Your health records, in your private vault.</h2>
+        <p>Add the free health connector and Grove can bring your records next to your own notes: lab results, medications, immunizations and visits. Then follow your health over time, and research complex questions with your AI and PubMed.</p>
+        <ul class="ticks">
+          <li>Ask about trends across years, not one portal page at a time.</li>
+          <li>Research with sources. The PubMed connector searches the medical literature, so answers can cite real studies.</li>
+          <li>A local model by default. Grove recommends a medical model like <a href="https://deepmind.google/models/gemma/medgemma/" rel="noopener">MedGemma</a> running on your own computer, for example with <a href="https://ollama.com/library/medgemma" rel="noopener">Ollama</a>. If you pick a cloud model, Grove warns you first and names the company.</li>
+          <li>Health chats aren't saved by default.</li>
+          <li>The Health panel keeps your records as encrypted private notes, updated in place, so your results show up on the graph and the timeline.</li>
+        </ul>
+        <div class="cta left">
+          <a class="btn ghost" href="https://myaihealth.ca" rel="noopener">About the health connector</a>
+          <a class="btn ghost" href="https://github.com/JCrossman/ab-health-mcp" rel="noopener">Source code</a>
+        </div>
+        <p class="fine">Opt-in: in Grove, Settings → Connectors → Browse → Health. If you never add it, you won't see any of it. Real records work for Albertans through MyHealth Records and MyChart, and anyone can try the demo mode with a fictional family. Free and open source. Grove is not medical advice. Talk to your care team about your results.</p>
+      </div>
     </section>
 
     <section id="kindle" class="kindle" aria-labelledby="k-h">
