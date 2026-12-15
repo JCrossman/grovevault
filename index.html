@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://grovevault.ca/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Grove: the AI-native notes app. Private by design. Shown with Grove's 3D graph of a notes vault.">
+  <meta property="og:image:alt" content="Grove: the AI-native notes app. Private by design. Shown with Grove's assistant adding to a packing list, with Open and Undo.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Grove">
   <meta name="twitter:card" content="summary_large_image">
@@ -67,8 +67,8 @@
           <p>Type <code>[[</code> to link. Grove shows linked and unlinked mentions, and rewrites every link when you rename a note.</p>
         </li>
         <li>
-          <h3>Graph in 2D, 3D and time</h3>
-          <p>See how ideas connect, orbit them in 3D, and replay how your vault grew. <a href="#graph">See the time-lapse</a></p>
+          <h3>Graph in 2D, 3D and 4D</h3>
+          <p>See how ideas connect, orbit them in 3D, and add the fourth dimension, time, to replay how your vault grew. <a href="#graph">Watch it</a></p>
         </li>
         <li>
           <h3>Boards</h3>
@@ -79,8 +79,8 @@
           <p>Turn note properties into a live table or card view. Filter, sort and edit a cell, and Grove writes it back to the note.</p>
         </li>
         <li>
-          <h3>Publish a garden</h3>
-          <p>Turn chosen notes into a website with links, backlinks, a graph and search. Nothing publishes unless you switch it on, and Grove exports a site folder you can host anywhere.</p>
+          <h3>Made for everyone</h3>
+          <p>Text size up to 250%, Dynamic Type on iPhone, reduce motion, increased contrast, full keyboard navigation, and a screen-reader view of the graph.</p>
         </li>
         <li>
           <h3>Your choice of AI, even your own</h3>
@@ -95,15 +95,18 @@
           <p>Write what you want made, press Build, and a coding agent turns the note into a working project on your computer.</p>
         </li>
       </ul>
-      <p class="a11y-line">Made for everyone: text size up to 250%, Dynamic Type on iPhone, reduce motion, increased contrast, full keyboard navigation, and a screen-reader view of the graph.</p>
     </section>
 
 
     <section id="graph" class="graph" aria-labelledby="g-h">
-      <p class="eyebrow">2D · 3D · 4D</p>
+      <p class="eyebrow">2D · 3D · 4D (3D plus time)</p>
       <h2 id="g-h">Watch your thinking grow.</h2>
       <p class="sub">Your notes as a living map. Explore it flat, orbit it in 3D, then press play on the timeline and watch every note and link appear in the order your vault grew.</p>
-      <figure class="shot"><picture><source srcset="img/graph-timeline-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/graph-timeline-light.jpg" width="2000" height="1250" loading="lazy" alt="Grove's 3D graph of a notes vault partway through a time-lapse. The timeline slider is about three quarters along and the newest notes glow green as they appear."></picture></figure>
+      <figure class="shot timelapse">
+        <video class="theme-dark" autoplay muted loop playsinline preload="auto" poster="img/timelapse-dark.jpg" width="1280" height="800" aria-label="Grove's 3D graph playing its timeline: notes and links appear one by one as the date moves from December 2025 to now."><source src="img/timelapse-dark.webm" type="video/webm"><source src="img/timelapse-dark.mp4" type="video/mp4"></video>
+        <video class="theme-light" autoplay muted loop playsinline preload="auto" poster="img/timelapse-light.jpg" width="1280" height="800" aria-label="Grove's 3D graph playing its timeline: notes and links appear one by one as the date moves from December 2025 to now."><source src="img/timelapse-light.webm" type="video/webm"><source src="img/timelapse-light.mp4" type="video/mp4"></video>
+        <figcaption>The timeline playing on a sample vault: each note and link appears when it was made.</figcaption>
+      </figure>
       <ul class="ticks">
         <li>Each note appears when it was written. Grove uses the date in the note, or when the file was made.</li>
         <li>Links are timestamped from now on, and Grove estimates when your older links were made, marked as estimates.</li>
@@ -269,6 +272,12 @@
     <p><img src="img/icon.svg" alt="" width="20" height="20"> Grove · <a href="https://github.com/JCrossman/grovevault/releases">All releases</a></p>
   </footer>
   <script>
+    // Respect reduced motion: stop the time-lapse and give it controls instead.
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelectorAll('.timelapse video').forEach((v) => {
+      if (reduce) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+      else v.play().catch(() => { v.controls = true; });
+    });
     // Show the current version from the public releases feed; the link works without it.
     fetch('https://api.github.com/repos/JCrossman/grovevault/releases/latest')
       .then((r) => (r.ok ? r.json() : null))

@@ -161,3 +161,7 @@ picture img { display: block; }
 .graph h2 { margin-bottom: 14px; }
 .graph .sub { color: var(--muted); max-width: 700px; margin: 0 auto 36px; }
 .graph .ticks { text-align: left; max-width: 760px; margin: 32px auto 0; }
+.timelapse video { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg-alt); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.55); }
+.timelapse figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; }
+.theme-light { display: none !important; }
+@media (prefers-color-scheme: light) { .theme-light { display: block !important; } .theme-dark { display: none !important; } }
